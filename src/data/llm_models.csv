@@ -71,6 +71,11 @@ Kimi,kimi-k2.7-code,0.95,4.00,262144,-,https://platform.kimi.ai/docs/pricing/cha
 Kimi,kimi-k2.7-code-highspeed,1.90,8.00,262144,-,https://platform.kimi.ai/docs/pricing/chat,-
 Kimi,kimi-k2.6,0.95,4.00,262144,-,https://platform.kimi.ai/docs/pricing/chat,-
 TypeSafe,jev-1.13.0,0.042,0.00,64000,-,https://docs.typesafe.ai/models,-
+Sakana AI,fugu,5.00,25.00,-,-,https://console.sakana.ai/pricing,-
+Sakana AI,fugu-ultra-v2.0,5.00,30.00,-,-,https://console.sakana.ai/pricing,-
+Sakana AI,fugu-max-v2.0,1.00,4.50,-,-,https://console.sakana.ai/pricing,-
+Sakana AI,fugu-max-v1.0,2.00,6.00,-,-,https://console.sakana.ai/pricing,-
+Sakana AI,sakana-namazu-v1.0,1.90,6.00,-,-,https://console.sakana.ai/pricing,-
 Bedrock(Anthropic),Claude Fable 5.1,10.00,50.00,1000000,128000,https://aws.amazon.com/bedrock/pricing/,-
 Bedrock(Anthropic),Claude Mythos 5.1,10.00,50.00,1000000,128000,https://aws.amazon.com/bedrock/pricing/,-
 Bedrock(Anthropic),Claude Opus 5,5.00,25.00,1000000,128000,https://aws.amazon.com/bedrock/pricing/,-
